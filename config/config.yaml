@@ -1,0 +1,91 @@
+project:
+  name: "CreatorLens"
+  version: "1.0.0"
+  description: "YouTube Audience Intelligence System"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  outputs: "data/outputs"
+  embeddings_cache: "data/processed/embeddings_cache.npy"
+  clusters_output: "data/outputs/clusters.parquet"
+  trends_output: "data/outputs/trends.parquet"
+
+ingestion:
+  max_comments_per_video: 500
+  max_comments_per_channel: 2000
+  max_videos_per_channel: 20
+  order: "relevance"          # relevance | time
+  retry_attempts: 3
+  retry_backoff_seconds: 2
+
+preprocessing:
+  min_comment_length: 5
+  max_comment_length: 1000
+  remove_urls: true
+  remove_emojis: false          # keep emojis as signals, extract separately
+  normalize_hinglish: true
+  spam_like_threshold: 5        # flag comments with likes < threshold on short text
+  dedup_strategy: "exact"       # exact | semantic
+
+embeddings:
+  model_name: "paraphrase-multilingual-MiniLM-L12-v2"
+  batch_size: 64
+  normalize: true
+  cache_embeddings: true
+
+clustering:
+  reducer: "umap"               # umap | pca
+  umap_n_components: 5
+  umap_n_neighbors: 15
+  umap_min_dist: 0.0
+  umap_metric: "cosine"
+  algorithm: "hdbscan"          # hdbscan | kmeans
+  hdbscan_min_cluster_size: 10
+  hdbscan_min_samples: 5
+  hdbscan_metric: "euclidean"
+  kmeans_n_clusters: 15         # used only if algorithm: kmeans
+  top_n_representative: 5
+  min_cluster_quality_score: 0.1
+
+sentiment:
+  model_name: "cardiffnlp/twitter-roberta-base-sentiment-latest"
+  batch_size: 32
+  labels: ["negative", "neutral", "positive"]
+  confidence_threshold: 0.5
+
+intent:
+  strategy: "hybrid"            # hybrid | zero_shot | embedding | rules
+  zero_shot_model: "facebook/bart-large-mnli"
+  embedding_similarity_threshold: 0.45
+  confidence_threshold: 0.4
+  categories:
+    - "career_confusion"
+    - "course_demand"
+    - "hardware_constraint"
+    - "purchase_signal"
+    - "content_request"
+    - "frustration"
+    - "positive_feedback"
+    - "comparison"
+    - "roadmap_request"
+    - "general_comment"
+
+trends:
+  window_days: 30
+  min_mentions_for_trend: 3
+  growth_rate_threshold: 0.2    # 20% week-over-week to qualify as trending
+  top_n_trends: 20
+  smoothing_window: 7           # days for rolling average
+
+insights:
+  top_clusters_for_report: 10
+  min_cluster_size_for_insight: 5
+  tfidf_top_keywords: 10
+  output_format: "markdown"     # markdown | json
+
+dashboard:
+  host: "0.0.0.0"
+  port: 7860
+  share: true                   # Gradio public link for Colab
+  theme: "default"

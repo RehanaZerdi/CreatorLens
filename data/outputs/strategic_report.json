@@ -1,0 +1,296 @@
+{
+  "overview": {
+    "total_comments": 856,
+    "date_range": "2025-06-22 to 2025-12-29",
+    "unique_videos": 1,
+    "avg_quality_score": 0.361,
+    "sentiment_distribution_pct": {
+      "neutral": 78.4,
+      "positive": 16.5,
+      "negative": 5.1
+    },
+    "top_intents": {
+      "course_demand": 234,
+      "positive_feedback": 181,
+      "career_confusion": 83,
+      "content_request": 71,
+      "purchase_signal": 67
+    },
+    "top_languages": {
+      "en": 651,
+      "id": 51,
+      "fr": 18,
+      "et": 18,
+      "so": 17
+    }
+  },
+  "top_pain_points": [],
+  "content_opportunities": [],
+  "monetization_signals": {
+    "purchase_signal_count": 67,
+    "purchase_signal_pct": 7.83,
+    "top_keywords_in_purchase_comments": [
+      "course",
+      "buy",
+      "ml",
+      "sir",
+      "want",
+      "student",
+      "purchase",
+      "data",
+      "science",
+      "bhaiya"
+    ],
+    "high_engagement_purchase_comments": [
+      "Bhaiya apka Data science course to much helpful now m final year student learning your course thanks for providing this course in affordable price and m skilled up because of u",
+      "If someone will ask me whom do you trust blindly in youtube then CWH channel will be one of my answers..When I first saw your data science course, without a second thought I had decided to purchase it. I have watched your python playlist in youtube till the end..Harry bhai is an emotion for me..",
+      "sir please i want to purchase this course but its expenses aap iske price thode kam kar dijiye"
+    ]
+  },
+  "audience_sentiment": {
+    "sentiment_distribution_pct": {
+      "neutral": 78.4,
+      "positive": 16.5,
+      "negative": 5.1
+    },
+    "avg_sentiment_score": 0.1058,
+    "emotion_distribution": {
+      "neutral": 679,
+      "excitement": 62,
+      "confusion": 54,
+      "satisfaction": 42,
+      "frustration": 19
+    },
+    "frustration_comment_count": 19,
+    "audience_satisfaction_risk": false
+  },
+  "rising_topics": [],
+  "content_gaps": [
+    {
+      "index": 0,
+      "cluster_id": 10,
+      "total": 16,
+      "demand_count": 16,
+      "positive_count": 1,
+      "negative_count": 0,
+      "demand_ratio": 1.0,
+      "satisfaction_ratio": 0.0625,
+      "gap_score": 0.9375
+    },
+    {
+      "index": 1,
+      "cluster_id": 2,
+      "total": 18,
+      "demand_count": 16,
+      "positive_count": 0,
+      "negative_count": 1,
+      "demand_ratio": 0.8888888888888888,
+      "satisfaction_ratio": 0.0,
+      "gap_score": 0.8888888888888888
+    },
+    {
+      "index": 2,
+      "cluster_id": 6,
+      "total": 12,
+      "demand_count": 10,
+      "positive_count": 0,
+      "negative_count": 0,
+      "demand_ratio": 0.8333333333333334,
+      "satisfaction_ratio": 0.0,
+      "gap_score": 0.8333333333333334
+    },
+    {
+      "index": 3,
+      "cluster_id": 21,
+      "total": 12,
+      "demand_count": 10,
+      "positive_count": 0,
+      "negative_count": 1,
+      "demand_ratio": 0.8333333333333334,
+      "satisfaction_ratio": 0.0,
+      "gap_score": 0.8333333333333334
+    },
+    {
+      "index": 4,
+      "cluster_id": 8,
+      "total": 10,
+      "demand_count": 8,
+      "positive_count": 1,
+      "negative_count": 0,
+      "demand_ratio": 0.8,
+      "satisfaction_ratio": 0.1,
+      "gap_score": 0.7000000000000001
+    },
+    {
+      "index": 5,
+      "cluster_id": 18,
+      "total": 36,
+      "demand_count": 26,
+      "positive_count": 2,
+      "negative_count": 0,
+      "demand_ratio": 0.7222222222222222,
+      "satisfaction_ratio": 0.05555555555555555,
+      "gap_score": 0.6666666666666666
+    },
+    {
+      "index": 6,
+      "cluster_id": 14,
+      "total": 12,
+      "demand_count": 7,
+      "positive_count": 0,
+      "negative_count": 0,
+      "demand_ratio": 0.5833333333333334,
+      "satisfaction_ratio": 0.0,
+      "gap_score": 0.5833333333333334
+    },
+    {
+      "index": 7,
+      "cluster_id": 13,
+      "total": 19,
+      "demand_count": 15,
+      "positive_count": 4,
+      "negative_count": 1,
+      "demand_ratio": 0.7894736842105263,
+      "satisfaction_ratio": 0.21052631578947367,
+      "gap_score": 0.5789473684210527
+    },
+    {
+      "index": 8,
+      "cluster_id": 3,
+      "total": 33,
+      "demand_count": 21,
+      "positive_count": 6,
+      "negative_count": 0,
+      "demand_ratio": 0.6363636363636364,
+      "satisfaction_ratio": 0.18181818181818182,
+      "gap_score": 0.45454545454545453
+    },
+    {
+      "index": 9,
+      "cluster_id": 19,
+      "total": 21,
+      "demand_count": 11,
+      "positive_count": 2,
+      "negative_count": 1,
+      "demand_ratio": 0.5238095238095238,
+      "satisfaction_ratio": 0.09523809523809523,
+      "gap_score": 0.4285714285714286
+    },
+    {
+      "index": 10,
+      "cluster_id": 4,
+      "total": 42,
+      "demand_count": 19,
+      "positive_count": 1,
+      "negative_count": 2,
+      "demand_ratio": 0.4523809523809524,
+      "satisfaction_ratio": 0.023809523809523808,
+      "gap_score": 0.4285714285714286
+    },
+    {
+      "index": 11,
+      "cluster_id": 5,
+      "total": 44,
+      "demand_count": 18,
+      "positive_count": 4,
+      "negative_count": 5,
+      "demand_ratio": 0.4090909090909091,
+      "satisfaction_ratio": 0.09090909090909091,
+      "gap_score": 0.31818181818181823
+    },
+    {
+      "index": 12,
+      "cluster_id": 23,
+      "total": 32,
+      "demand_count": 20,
+      "positive_count": 12,
+      "negative_count": 3,
+      "demand_ratio": 0.625,
+      "satisfaction_ratio": 0.375,
+      "gap_score": 0.25
+    },
+    {
+      "index": 13,
+      "cluster_id": 22,
+      "total": 16,
+      "demand_count": 7,
+      "positive_count": 3,
+      "negative_count": 2,
+      "demand_ratio": 0.4375,
+      "satisfaction_ratio": 0.1875,
+      "gap_score": 0.25
+    },
+    {
+      "index": 14,
+      "cluster_id": 9,
+      "total": 13,
+      "demand_count": 4,
+      "positive_count": 1,
+      "negative_count": 1,
+      "demand_ratio": 0.3076923076923077,
+      "satisfaction_ratio": 0.07692307692307693,
+      "gap_score": 0.23076923076923078
+    },
+    {
+      "index": 15,
+      "cluster_id": 12,
+      "total": 19,
+      "demand_count": 5,
+      "positive_count": 1,
+      "negative_count": 1,
+      "demand_ratio": 0.2631578947368421,
+      "satisfaction_ratio": 0.05263157894736842,
+      "gap_score": 0.21052631578947367
+    },
+    {
+      "index": 16,
+      "cluster_id": 17,
+      "total": 92,
+      "demand_count": 24,
+      "positive_count": 7,
+      "negative_count": 5,
+      "demand_ratio": 0.2608695652173913,
+      "satisfaction_ratio": 0.07608695652173914,
+      "gap_score": 0.18478260869565216
+    },
+    {
+      "index": 17,
+      "cluster_id": 11,
+      "total": 42,
+      "demand_count": 20,
+      "positive_count": 15,
+      "negative_count": 0,
+      "demand_ratio": 0.47619047619047616,
+      "satisfaction_ratio": 0.35714285714285715,
+      "gap_score": 0.11904761904761901
+    },
+    {
+      "index": 18,
+      "cluster_id": 1,
+      "total": 37,
+      "demand_count": 15,
+      "positive_count": 12,
+      "negative_count": 1,
+      "demand_ratio": 0.40540540540540543,
+      "satisfaction_ratio": 0.32432432432432434,
+      "gap_score": 0.08108108108108109
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "type": "monetization",
+      "recommendation": "7.8% of comments show purchase intent. Consider launching a course or paid resource in the next 30-60 days."
+    },
+    {
+      "priority": "medium",
+      "type": "content_gap",
+      "recommendation": "19 underserved topic areas identified. High demand + low satisfaction = first-mover advantage."
+    },
+    {
+      "priority": "low",
+      "type": "accessibility",
+      "recommendation": "16 comments mention hardware constraints. Consider adding a Colab-ready workflow to reduce entry barriers."
+    }
+  ]
+}
